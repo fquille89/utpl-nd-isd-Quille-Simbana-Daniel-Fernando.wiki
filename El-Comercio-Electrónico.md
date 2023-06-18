@@ -17,3 +17,18 @@ En esta sección, puedes enumerar y describir los componentes principales de una
 
 ## Plataformas de Comercio Electrónico
 En esta sección, puedes mencionar algunas de las plataformas populares para crear tiendas en línea, como Shopify, WooCommerce, Magento, entre otras. Brinda una descripción general de cada plataforma y menciona sus características principales, ventajas y desventajas.
+
+## Mejores Prácticas de Comercio Electrónico
+
+Proporciona consejos y recomendaciones sobre las mejores prácticas para el éxito en el comercio electrónico. Algunos temas que puedes abordar incluyen:
+
+* Diseño y usabilidad de la tienda en línea.
+* Estrategias de marketing digital para atraer clientes.
+* Optimización de la velocidad de carga de la tienda.
+* Seguridad y protección de datos del cliente.
+* Atención al cliente y gestión de devoluciones.
+
+## Ecommerce real
+
+En nuestra empresa disponemos de una tienda en línea, la cual considera estos temas tratados anteriormente. 
+[Entregas BOX](https://entregasbox.com/)
