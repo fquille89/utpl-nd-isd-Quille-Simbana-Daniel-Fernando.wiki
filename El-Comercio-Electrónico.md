@@ -31,4 +31,5 @@ Proporciona consejos y recomendaciones sobre las mejores prácticas para el éxi
 ## Ecommerce real
 
 En nuestra empresa disponemos de una tienda en línea, la cual considera estos temas tratados anteriormente. 
-[Entregas BOX](https://entregasbox.com/)
+
+Accede mediante este link: [Entregas BOX](https://entregasbox.com/)
